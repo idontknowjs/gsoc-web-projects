@@ -123,7 +123,7 @@ More projects under Apache Foundation, info [here](https://cwiki.apache.org/conf
   <br>
   GitHub Repo(s) [here](https://github.com/RocketChat/Rocket.Chat)
   <br>
-  More info (2021) [here](https://docs.rocket.chat/contributors/gsoc/google-summer-of-code-2021#project-ideas)
+  More info (2021) [here](https://github.com/RocketChat/google-summer-of-code/blob/main/google-summer-of-code-2021.md#project-ideas)
 
 ## 5. Score Labs
 
@@ -369,7 +369,7 @@ More Score Labs projects [here](https://scorelab.org/gsoc/)
 
 - Sugarizer Story activity (**JavaScript, HTML5, Vue**)
   <br>
-  More info [here](hhttps://github.com/sugarlabs/GSoC/blob/master/Ideas-2021.md#sugarizer-story-activity)
+  More info [here](https://github.com/sugarlabs/GSoC/blob/master/Ideas-2021.md) 
 
 - Sugarizer Story activity (**JavaScript, HTML5, Vue**)
   <br>
