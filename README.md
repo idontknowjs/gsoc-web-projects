@@ -18,7 +18,7 @@
 - **GSoC 2023**: 20 organizations with web projects
 - **GSoC 2022**: 31 organizations with web projects
 
-> 🔄 **Auto-updates weekly** | 📅 Last updated: 2026-06-08 10:40:55
+> 🔄 **Auto-updates weekly** | 📅 Last updated: 2026-06-15 15:06:11
 
 ## 🚀 GSoC 2026 - Web Development Organizations
 
@@ -26,28 +26,28 @@
 
 | No. | Organization | Web Technologies |
 |-----|--------------|------------------|
-| 1. | [Open Science Initiative for Perfusion Imaging](#2026-open-science-initiative-for-perfusion-imaging) | Less |
-| 2. | [Neutralinojs](#2026-neutralinojs) | CSS, HTML, JavaScript |
-| 3. | [Graphite](#2026-graphite) | Node.js |
+| 1. | [Neutralinojs](#2026-neutralinojs) | CSS, HTML, JavaScript |
+| 2. | [Django Software Foundation](#2026-django-software-foundation) | Django |
+| 3. | [JdeRobot](#2026-jderobot) | JavaScript |
 | 4. | [Joomla!](#2026-joomla!) | HTML |
-| 5. | [National Resource for Network Biology (NRNB)](#2026-national-resource-for-network-biology-(nrnb)) | HTML |
-| 6. | [Boa](#2026-boa) | JavaScript, Node.js |
-| 7. | [stdlib](#2026-stdlib) | JavaScript, Node.js |
-| 8. | [Git](#2026-git) | Ruby on Rails |
-| 9. | [Alaska](#2026-alaska) | REST API |
-| 10. | [JdeRobot](#2026-jderobot) | JavaScript |
-| 11. | [webpack](#2026-webpack) | JavaScript, Node.js, REST API, Webpack |
-| 12. | [JBoss Community](#2026-jboss-community) | Node.js |
-| 13. | [Jenkins](#2026-jenkins) | JavaScript |
-| 14. | [OpenAstronomy](#2026-openastronomy) | HTML |
-| 15. | [BRL-CAD](#2026-brl-cad) | JavaScript |
-| 16. | [Django Software Foundation](#2026-django-software-foundation) | Django |
-| 17. | [Processing Foundation](#2026-processing-foundation) | JavaScript |
-| 18. | [API Dash](#2026-api-dash) | GraphQL, Node.js, React, TypeScript |
-| 19. | [Haskell.org](#2026-haskellorg) | JavaScript |
-| 20. | [Python Software Foundation](#2026-python-software-foundation) | HTML |
-| 21. | [MetaCall](#2026-metacall) | Node.js |
-| 22. | [rocket.chat](#2026-rocketchat) | Node.js, TypeScript |
+| 5. | [MetaCall](#2026-metacall) | Node.js |
+| 6. | [JBoss Community](#2026-jboss-community) | Node.js |
+| 7. | [Git](#2026-git) | Ruby on Rails |
+| 8. | [stdlib](#2026-stdlib) | JavaScript, Node.js |
+| 9. | [Jenkins](#2026-jenkins) | JavaScript |
+| 10. | [API Dash](#2026-api-dash) | GraphQL, Node.js, React, TypeScript |
+| 11. | [Graphite](#2026-graphite) | Node.js |
+| 12. | [Python Software Foundation](#2026-python-software-foundation) | HTML |
+| 13. | [rocket.chat](#2026-rocketchat) | Node.js, TypeScript |
+| 14. | [National Resource for Network Biology (NRNB)](#2026-national-resource-for-network-biology-(nrnb)) | HTML |
+| 15. | [Processing Foundation](#2026-processing-foundation) | JavaScript |
+| 16. | [Alaska](#2026-alaska) | REST API |
+| 17. | [BRL-CAD](#2026-brl-cad) | JavaScript |
+| 18. | [Haskell.org](#2026-haskellorg) | JavaScript |
+| 19. | [Open Science Initiative for Perfusion Imaging](#2026-open-science-initiative-for-perfusion-imaging) | Less |
+| 20. | [Boa](#2026-boa) | JavaScript, Node.js |
+| 21. | [webpack](#2026-webpack) | JavaScript, Node.js, REST API, Webpack |
+| 22. | [OpenAstronomy](#2026-openastronomy) | HTML |
 
 <br>
 
@@ -57,28 +57,28 @@
 
 | No. | Organization | Web Technologies |
 |-----|--------------|------------------|
-| 1. | [National Resource for Network Biology (NRNB)](#2025-national-resource-for-network-biology-(nrnb)) | HTML |
-| 2. | [OpenAstronomy](#2025-openastronomy) | HTML |
-| 3. | [Haskell.org](#2025-haskellorg) | JavaScript |
+| 1. | [OpenAstronomy](#2025-openastronomy) | HTML |
+| 2. | [Plone Foundation](#2025-plone-foundation) | React |
+| 3. | [freifunk](#2025-freifunk) | Babel |
 | 4. | [JdeRobot](#2025-jderobot) | JavaScript |
-| 5. | [Graphite](#2025-graphite) | Node.js |
-| 6. | [Alaska](#2025-alaska) | REST API |
-| 7. | [Git](#2025-git) | Ruby on Rails |
-| 8. | [Jenkins](#2025-jenkins) | JavaScript |
-| 9. | [Python Software Foundation](#2025-python-software-foundation) | HTML |
-| 10. | [BRL-CAD](#2025-brl-cad) | JavaScript |
-| 11. | [Django Software Foundation](#2025-django-software-foundation) | Django |
-| 12. | [Processing Foundation](#2025-processing-foundation) | JavaScript |
-| 13. | [Plone Foundation](#2025-plone-foundation) | React |
-| 14. | [API Dash](#2025-api-dash) | GraphQL, Node.js, React, TypeScript |
-| 15. | [Joomla!](#2025-joomla!) | HTML |
-| 16. | [freifunk](#2025-freifunk) | Babel |
-| 17. | [Electron](#2025-electron) | CSS, HTML, JavaScript, Node.js |
+| 5. | [Python Software Foundation](#2025-python-software-foundation) | HTML |
+| 6. | [Graphite](#2025-graphite) | Node.js |
+| 7. | [API Dash](#2025-api-dash) | GraphQL, Node.js, React, TypeScript |
+| 8. | [stdlib](#2025-stdlib) | JavaScript, Node.js |
+| 9. | [Open Science Initiative for Perfusion Imaging](#2025-open-science-initiative-for-perfusion-imaging) | Less |
+| 10. | [Checker Framework](#2025-checker-framework) | HTML |
+| 11. | [Electron](#2025-electron) | CSS, HTML, JavaScript, Node.js |
+| 12. | [Git](#2025-git) | Ruby on Rails |
+| 13. | [Joomla!](#2025-joomla!) | HTML |
+| 14. | [National Resource for Network Biology (NRNB)](#2025-national-resource-for-network-biology-(nrnb)) | HTML |
+| 15. | [webpack](#2025-webpack) | JavaScript, Node.js, REST API, Webpack |
+| 16. | [BRL-CAD](#2025-brl-cad) | JavaScript |
+| 17. | [Django Software Foundation](#2025-django-software-foundation) | Django |
 | 18. | [rocket.chat](#2025-rocketchat) | Node.js, TypeScript |
-| 19. | [stdlib](#2025-stdlib) | JavaScript, Node.js |
-| 20. | [Checker Framework](#2025-checker-framework) | HTML |
-| 21. | [webpack](#2025-webpack) | JavaScript, Node.js, REST API, Webpack |
-| 22. | [Open Science Initiative for Perfusion Imaging](#2025-open-science-initiative-for-perfusion-imaging) | Less |
+| 19. | [Processing Foundation](#2025-processing-foundation) | JavaScript |
+| 20. | [Haskell.org](#2025-haskellorg) | JavaScript |
+| 21. | [Alaska](#2025-alaska) | REST API |
+| 22. | [Jenkins](#2025-jenkins) | JavaScript |
 
 <br>
 
@@ -88,34 +88,34 @@
 
 | No. | Organization | Web Technologies |
 |-----|--------------|------------------|
-| 1. | [The ENIGMA Team](#2024-the-enigma-team) | JavaScript |
-| 2. | [National Resource for Network Biology (NRNB)](#2024-national-resource-for-network-biology-(nrnb)) | HTML |
-| 3. | [Open Science Initiative for Perfusion Imaging](#2024-open-science-initiative-for-perfusion-imaging) | Less |
-| 4. | [Python Software Foundation](#2024-python-software-foundation) | HTML |
-| 5. | [Apertium](#2024-apertium) | Less |
-| 6. | [OpenAstronomy](#2024-openastronomy) | HTML |
-| 7. | [Haskell.org](#2024-haskellorg) | JavaScript |
-| 8. | [Git](#2024-git) | Ruby on Rails |
-| 9. | [Graphite](#2024-graphite) | Node.js |
-| 10. | [caMicroscope](#2024-camicroscope) | HTML |
-| 11. | [Polypheny](#2024-polypheny) | REST API |
+| 1. | [freifunk](#2024-freifunk) | Babel |
+| 2. | [Electron](#2024-electron) | CSS, HTML, JavaScript, Node.js |
+| 3. | [Haskell.org](#2024-haskellorg) | JavaScript |
+| 4. | [Django Software Foundation](#2024-django-software-foundation) | Django |
+| 5. | [Alaska](#2024-alaska) | REST API |
+| 6. | [Nightwatch.js](#2024-nightwatchjs) | Angular, JavaScript, Node.js, React, Vue.js |
+| 7. | [The ENIGMA Team](#2024-the-enigma-team) | JavaScript |
+| 8. | [Open Science Initiative for Perfusion Imaging](#2024-open-science-initiative-for-perfusion-imaging) | Less |
+| 9. | [webpack](#2024-webpack) | JavaScript, Node.js, REST API, Webpack |
+| 10. | [OpenAstronomy](#2024-openastronomy) | HTML |
+| 11. | [Purr Data](#2024-purr-data) | HTML |
 | 12. | [MetaCall](#2024-metacall) | Node.js |
-| 13. | [Plone Foundation](#2024-plone-foundation) | React |
-| 14. | [webpack](#2024-webpack) | JavaScript, Node.js, REST API, Webpack |
-| 15. | [Electron](#2024-electron) | CSS, HTML, JavaScript, Node.js |
-| 16. | [Purr Data](#2024-purr-data) | HTML |
-| 17. | [API Dash](#2024-api-dash) | GraphQL, Node.js, React, TypeScript |
-| 18. | [Nightwatch.js](#2024-nightwatchjs) | Angular, JavaScript, Node.js, React, Vue.js |
-| 19. | [rocket.chat](#2024-rocketchat) | Node.js, TypeScript |
-| 20. | [stdlib](#2024-stdlib) | JavaScript, Node.js |
-| 21. | [Jenkins](#2024-jenkins) | JavaScript |
-| 22. | [Django Software Foundation](#2024-django-software-foundation) | Django |
-| 23. | [Alaska](#2024-alaska) | REST API |
-| 24. | [BRL-CAD](#2024-brl-cad) | JavaScript |
-| 25. | [Open Chemistry](#2024-open-chemistry) | Babel |
-| 26. | [freifunk](#2024-freifunk) | Babel |
-| 27. | [JdeRobot](#2024-jderobot) | JavaScript |
-| 28. | [Neutralinojs](#2024-neutralinojs) | CSS, HTML, JavaScript |
+| 13. | [BRL-CAD](#2024-brl-cad) | JavaScript |
+| 14. | [Git](#2024-git) | Ruby on Rails |
+| 15. | [Jenkins](#2024-jenkins) | JavaScript |
+| 16. | [Python Software Foundation](#2024-python-software-foundation) | HTML |
+| 17. | [Open Chemistry](#2024-open-chemistry) | Babel |
+| 18. | [API Dash](#2024-api-dash) | GraphQL, Node.js, React, TypeScript |
+| 19. | [Neutralinojs](#2024-neutralinojs) | CSS, HTML, JavaScript |
+| 20. | [National Resource for Network Biology (NRNB)](#2024-national-resource-for-network-biology-(nrnb)) | HTML |
+| 21. | [Plone Foundation](#2024-plone-foundation) | React |
+| 22. | [Polypheny](#2024-polypheny) | REST API |
+| 23. | [rocket.chat](#2024-rocketchat) | Node.js, TypeScript |
+| 24. | [caMicroscope](#2024-camicroscope) | HTML |
+| 25. | [Apertium](#2024-apertium) | Less |
+| 26. | [JdeRobot](#2024-jderobot) | JavaScript |
+| 27. | [stdlib](#2024-stdlib) | JavaScript, Node.js |
+| 28. | [Graphite](#2024-graphite) | Node.js |
 
 <br>
 
@@ -125,26 +125,26 @@
 
 | No. | Organization | Web Technologies |
 |-----|--------------|------------------|
-| 1. | [freifunk](#2023-freifunk) | Babel |
+| 1. | [XWiki](#2023-xwiki) | CSS, HTML, JavaScript |
 | 2. | [Git](#2023-git) | Ruby on Rails |
-| 3. | [MZmine and MS-DIAL](#2023-mzmine-and-ms-dial) | HTML |
-| 4. | [BRL-CAD](#2023-brl-cad) | JavaScript |
-| 5. | [rocket.chat](#2023-rocketchat) | Node.js, TypeScript |
-| 6. | [Apertium](#2023-apertium) | Less |
-| 7. | [caMicroscope](#2023-camicroscope) | HTML |
-| 8. | [MetaCall](#2023-metacall) | Node.js |
-| 9. | [Django Software Foundation](#2023-django-software-foundation) | Django |
-| 10. | [Plone Foundation](#2023-plone-foundation) | React |
-| 11. | [The ENIGMA Team](#2023-the-enigma-team) | JavaScript |
-| 12. | [Processing Foundation](#2023-processing-foundation) | JavaScript |
-| 13. | [National Resource for Network Biology (NRNB)](#2023-national-resource-for-network-biology-(nrnb)) | HTML |
-| 14. | [Open Chemistry](#2023-open-chemistry) | Babel |
-| 15. | [Python Software Foundation](#2023-python-software-foundation) | HTML |
-| 16. | [Purr Data](#2023-purr-data) | HTML |
-| 17. | [JdeRobot](#2023-jderobot) | JavaScript |
-| 18. | [Jenkins](#2023-jenkins) | JavaScript |
-| 19. | [XWiki](#2023-xwiki) | CSS, HTML, JavaScript |
-| 20. | [OpenAstronomy](#2023-openastronomy) | HTML |
+| 3. | [The ENIGMA Team](#2023-the-enigma-team) | JavaScript |
+| 4. | [caMicroscope](#2023-camicroscope) | HTML |
+| 5. | [BRL-CAD](#2023-brl-cad) | JavaScript |
+| 6. | [Plone Foundation](#2023-plone-foundation) | React |
+| 7. | [Processing Foundation](#2023-processing-foundation) | JavaScript |
+| 8. | [MZmine and MS-DIAL](#2023-mzmine-and-ms-dial) | HTML |
+| 9. | [Jenkins](#2023-jenkins) | JavaScript |
+| 10. | [Purr Data](#2023-purr-data) | HTML |
+| 11. | [MetaCall](#2023-metacall) | Node.js |
+| 12. | [freifunk](#2023-freifunk) | Babel |
+| 13. | [rocket.chat](#2023-rocketchat) | Node.js, TypeScript |
+| 14. | [OpenAstronomy](#2023-openastronomy) | HTML |
+| 15. | [Open Chemistry](#2023-open-chemistry) | Babel |
+| 16. | [Django Software Foundation](#2023-django-software-foundation) | Django |
+| 17. | [National Resource for Network Biology (NRNB)](#2023-national-resource-for-network-biology-(nrnb)) | HTML |
+| 18. | [Python Software Foundation](#2023-python-software-foundation) | HTML |
+| 19. | [JdeRobot](#2023-jderobot) | JavaScript |
+| 20. | [Apertium](#2023-apertium) | Less |
 
 <br>
 
@@ -154,51 +154,43 @@
 
 | No. | Organization | Web Technologies |
 |-----|--------------|------------------|
-| 1. | [OpenAstronomy](#2022-openastronomy) | HTML |
-| 2. | [Processing Foundation](#2022-processing-foundation) | JavaScript |
-| 3. | [Jenkins](#2022-jenkins) | JavaScript |
-| 4. | [MetaCall](#2022-metacall) | Node.js |
-| 5. | [freifunk](#2022-freifunk) | Babel |
-| 6. | [Haskell.org](#2022-haskellorg) | JavaScript |
-| 7. | [Polypheny](#2022-polypheny) | REST API |
-| 8. | [Django Software Foundation](#2022-django-software-foundation) | Django |
-| 9. | [SeaQL](#2022-seaql) | GraphQL |
-| 10. | [Forschungszentrum Jülich](#2022-forschungszentrum-jülich) | Node.js |
-| 11. | [The ENIGMA Team](#2022-the-enigma-team) | JavaScript |
-| 12. | [Git](#2022-git) | Ruby on Rails |
-| 13. | [syslog-ng](#2022-syslog-ng) | JavaScript, REST API |
-| 14. | [Open Chemistry](#2022-open-chemistry) | Babel |
-| 15. | [JBoss Community](#2022-jboss-community) | Node.js |
-| 16. | [Casbin](#2022-casbin) | JavaScript, Node.js |
-| 17. | [Neutralinojs](#2022-neutralinojs) | CSS, HTML, JavaScript |
-| 18. | [Plone Foundation](#2022-plone-foundation) | React |
-| 19. | [JdeRobot](#2022-jderobot) | JavaScript |
-| 20. | [Purr Data](#2022-purr-data) | HTML |
-| 21. | [Weaviate](#2022-weaviate) | GraphQL, REST API |
-| 22. | [rocket.chat](#2022-rocketchat) | Node.js, TypeScript |
-| 23. | [XWiki](#2022-xwiki) | CSS, HTML, JavaScript |
-| 24. | [FRRouting](#2022-frrouting) | Babel |
-| 25. | [Joomla!](#2022-joomla!) | HTML |
-| 26. | [Electron](#2022-electron) | CSS, HTML, JavaScript, Node.js |
-| 27. | [Godot Engine](#2022-godot-engine) | HTML |
-| 28. | [Python Software Foundation](#2022-python-software-foundation) | HTML |
-| 29. | [National Resource for Network Biology (NRNB)](#2022-national-resource-for-network-biology-(nrnb)) | HTML |
-| 30. | [Matrix.org](#2022-matrixorg) | WebRTC |
-| 31. | [BRL-CAD](#2022-brl-cad) | JavaScript |
+| 1. | [freifunk](#2022-freifunk) | Babel |
+| 2. | [rocket.chat](#2022-rocketchat) | Node.js, TypeScript |
+| 3. | [Git](#2022-git) | Ruby on Rails |
+| 4. | [National Resource for Network Biology (NRNB)](#2022-national-resource-for-network-biology-(nrnb)) | HTML |
+| 5. | [Python Software Foundation](#2022-python-software-foundation) | HTML |
+| 6. | [Joomla!](#2022-joomla!) | HTML |
+| 7. | [BRL-CAD](#2022-brl-cad) | JavaScript |
+| 8. | [JBoss Community](#2022-jboss-community) | Node.js |
+| 9. | [Haskell.org](#2022-haskellorg) | JavaScript |
+| 10. | [Casbin](#2022-casbin) | JavaScript, Node.js |
+| 11. | [Matrix.org](#2022-matrixorg) | WebRTC |
+| 12. | [Forschungszentrum Jülich](#2022-forschungszentrum-jülich) | Node.js |
+| 13. | [Neutralinojs](#2022-neutralinojs) | CSS, HTML, JavaScript |
+| 14. | [MetaCall](#2022-metacall) | Node.js |
+| 15. | [Open Chemistry](#2022-open-chemistry) | Babel |
+| 16. | [Purr Data](#2022-purr-data) | HTML |
+| 17. | [Plone Foundation](#2022-plone-foundation) | React |
+| 18. | [Godot Engine](#2022-godot-engine) | HTML |
+| 19. | [Polypheny](#2022-polypheny) | REST API |
+| 20. | [SeaQL](#2022-seaql) | GraphQL |
+| 21. | [OpenAstronomy](#2022-openastronomy) | HTML |
+| 22. | [Processing Foundation](#2022-processing-foundation) | JavaScript |
+| 23. | [Electron](#2022-electron) | CSS, HTML, JavaScript, Node.js |
+| 24. | [syslog-ng](#2022-syslog-ng) | JavaScript, REST API |
+| 25. | [Weaviate](#2022-weaviate) | GraphQL, REST API |
+| 26. | [XWiki](#2022-xwiki) | CSS, HTML, JavaScript |
+| 27. | [The ENIGMA Team](#2022-the-enigma-team) | JavaScript |
+| 28. | [JdeRobot](#2022-jderobot) | JavaScript |
+| 29. | [Jenkins](#2022-jenkins) | JavaScript |
+| 30. | [Django Software Foundation](#2022-django-software-foundation) | Django |
+| 31. | [FRRouting](#2022-frrouting) | Babel |
 
 <br>
 
 ## 📋 GSoC 2026 - Organization Details
 
-### 1. Open Science Initiative for Perfusion Imaging {#2026-open-science-initiative-for-perfusion-imaging}
-
-- **Technologies**: Less
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/open-science-initiative-for-perfusion-imaging)
-- **Website**: [Visit Website](https://osipi.ismrm.org/)
-
-<br>
-
-### 2. Neutralinojs {#2026-neutralinojs}
+### 1. Neutralinojs {#2026-neutralinojs}
 
 - **Technologies**: CSS, HTML, JavaScript
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/neutralinojs)
@@ -206,11 +198,19 @@
 
 <br>
 
-### 3. Graphite {#2026-graphite}
+### 2. Django Software Foundation {#2026-django-software-foundation}
 
-- **Technologies**: Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/graphite)
-- **Website**: [Visit Website](https://graphite.art)
+- **Technologies**: Django
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/django-software-foundation-8o)
+- **Website**: [Visit Website](https://www.djangoproject.com)
+
+<br>
+
+### 3. JdeRobot {#2026-jderobot}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/jderobot)
+- **Website**: [Visit Website](http://jderobot.github.io)
 
 <br>
 
@@ -222,135 +222,7 @@
 
 <br>
 
-### 5. National Resource for Network Biology (NRNB) {#2026-national-resource-for-network-biology-(nrnb)}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/national-resource-for-network-biology-nrnb)
-- **Website**: [Visit Website](https://nrnb.org)
-
-<br>
-
-### 6. Boa {#2026-boa}
-
-- **Technologies**: JavaScript, Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/boa)
-- **Website**: [Visit Website](https://boajs.dev/)
-
-<br>
-
-### 7. stdlib {#2026-stdlib}
-
-- **Technologies**: JavaScript, Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/stdlib)
-- **Website**: [Visit Website](https://stdlib.io)
-
-<br>
-
-### 8. Git {#2026-git}
-
-- **Technologies**: Ruby on Rails
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/git)
-- **Website**: [Visit Website](https://git-scm.com/)
-
-<br>
-
-### 9. Alaska {#2026-alaska}
-
-- **Technologies**: REST API
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/alaska)
-- **Website**: [Visit Website](https://www.uaa.alaska.edu/research)
-
-<br>
-
-### 10. JdeRobot {#2026-jderobot}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/jderobot)
-- **Website**: [Visit Website](http://jderobot.github.io)
-
-<br>
-
-### 11. webpack {#2026-webpack}
-
-- **Technologies**: JavaScript, Node.js, REST API, Webpack
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/webpack)
-- **Website**: [Visit Website](https://webpack.js.org)
-
-<br>
-
-### 12. JBoss Community {#2026-jboss-community}
-
-- **Technologies**: Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/jboss-community)
-- **Website**: [Visit Website](http://www.jboss.org/)
-
-<br>
-
-### 13. Jenkins {#2026-jenkins}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/jenkins-wp)
-- **Website**: [Visit Website](https://jenkins.io)
-
-<br>
-
-### 14. OpenAstronomy {#2026-openastronomy}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/openastronomy)
-- **Website**: [Visit Website](https://openastronomy.org/)
-
-<br>
-
-### 15. BRL-CAD {#2026-brl-cad}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/brl-cad)
-- **Website**: [Visit Website](https://opencax.github.io/)
-
-<br>
-
-### 16. Django Software Foundation {#2026-django-software-foundation}
-
-- **Technologies**: Django
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/django-software-foundation-8o)
-- **Website**: [Visit Website](https://www.djangoproject.com)
-
-<br>
-
-### 17. Processing Foundation {#2026-processing-foundation}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/processing-foundation)
-- **Website**: [Visit Website](http://processingfoundation.org)
-
-<br>
-
-### 18. API Dash {#2026-api-dash}
-
-- **Technologies**: GraphQL, Node.js, React, TypeScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/api-dash)
-- **Website**: [Visit Website](https://apidash.dev)
-
-<br>
-
-### 19. Haskell.org {#2026-haskellorg}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/haskellorg)
-- **Website**: [Visit Website](https://haskell.org/)
-
-<br>
-
-### 20. Python Software Foundation {#2026-python-software-foundation}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/python-software-foundation)
-- **Website**: [Visit Website](https://python-gsoc.org/)
-
-<br>
-
-### 21. MetaCall {#2026-metacall}
+### 5. MetaCall {#2026-metacall}
 
 - **Technologies**: Node.js
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/metacall)
@@ -358,7 +230,63 @@
 
 <br>
 
-### 22. rocket.chat {#2026-rocketchat}
+### 6. JBoss Community {#2026-jboss-community}
+
+- **Technologies**: Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/jboss-community)
+- **Website**: [Visit Website](http://www.jboss.org/)
+
+<br>
+
+### 7. Git {#2026-git}
+
+- **Technologies**: Ruby on Rails
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/git)
+- **Website**: [Visit Website](https://git-scm.com/)
+
+<br>
+
+### 8. stdlib {#2026-stdlib}
+
+- **Technologies**: JavaScript, Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/stdlib)
+- **Website**: [Visit Website](https://stdlib.io)
+
+<br>
+
+### 9. Jenkins {#2026-jenkins}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/jenkins-wp)
+- **Website**: [Visit Website](https://jenkins.io)
+
+<br>
+
+### 10. API Dash {#2026-api-dash}
+
+- **Technologies**: GraphQL, Node.js, React, TypeScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/api-dash)
+- **Website**: [Visit Website](https://apidash.dev)
+
+<br>
+
+### 11. Graphite {#2026-graphite}
+
+- **Technologies**: Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/graphite)
+- **Website**: [Visit Website](https://graphite.art)
+
+<br>
+
+### 12. Python Software Foundation {#2026-python-software-foundation}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/python-software-foundation)
+- **Website**: [Visit Website](https://python-gsoc.org/)
+
+<br>
+
+### 13. rocket.chat {#2026-rocketchat}
 
 - **Technologies**: Node.js, TypeScript
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/rocketchat)
@@ -366,17 +294,81 @@
 
 <br>
 
-## 📋 GSoC 2025 - Organization Details
-
-### 1. National Resource for Network Biology (NRNB) {#2025-national-resource-for-network-biology-(nrnb)}
+### 14. National Resource for Network Biology (NRNB) {#2026-national-resource-for-network-biology-(nrnb)}
 
 - **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/national-resource-for-network-biology-nrnb)
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/national-resource-for-network-biology-nrnb)
 - **Website**: [Visit Website](https://nrnb.org)
 
 <br>
 
-### 2. OpenAstronomy {#2025-openastronomy}
+### 15. Processing Foundation {#2026-processing-foundation}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/processing-foundation)
+- **Website**: [Visit Website](http://processingfoundation.org)
+
+<br>
+
+### 16. Alaska {#2026-alaska}
+
+- **Technologies**: REST API
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/alaska)
+- **Website**: [Visit Website](https://www.uaa.alaska.edu/research)
+
+<br>
+
+### 17. BRL-CAD {#2026-brl-cad}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/brl-cad)
+- **Website**: [Visit Website](https://opencax.github.io/)
+
+<br>
+
+### 18. Haskell.org {#2026-haskellorg}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/haskellorg)
+- **Website**: [Visit Website](https://haskell.org/)
+
+<br>
+
+### 19. Open Science Initiative for Perfusion Imaging {#2026-open-science-initiative-for-perfusion-imaging}
+
+- **Technologies**: Less
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/open-science-initiative-for-perfusion-imaging)
+- **Website**: [Visit Website](https://osipi.ismrm.org/)
+
+<br>
+
+### 20. Boa {#2026-boa}
+
+- **Technologies**: JavaScript, Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/boa)
+- **Website**: [Visit Website](https://boajs.dev/)
+
+<br>
+
+### 21. webpack {#2026-webpack}
+
+- **Technologies**: JavaScript, Node.js, REST API, Webpack
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/webpack)
+- **Website**: [Visit Website](https://webpack.js.org)
+
+<br>
+
+### 22. OpenAstronomy {#2026-openastronomy}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2026/organizations/openastronomy)
+- **Website**: [Visit Website](https://openastronomy.org/)
+
+<br>
+
+## 📋 GSoC 2025 - Organization Details
+
+### 1. OpenAstronomy {#2025-openastronomy}
 
 - **Technologies**: HTML
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/openastronomy)
@@ -384,11 +376,19 @@
 
 <br>
 
-### 3. Haskell.org {#2025-haskellorg}
+### 2. Plone Foundation {#2025-plone-foundation}
 
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/haskellorg)
-- **Website**: [Visit Website](https://haskell.org/)
+- **Technologies**: React
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/plone-foundation)
+- **Website**: [Visit Website](https://plone.org)
+
+<br>
+
+### 3. freifunk {#2025-freifunk}
+
+- **Technologies**: Babel
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/freifunk)
+- **Website**: [Visit Website](https://freifunk.net/en)
 
 <br>
 
@@ -400,39 +400,7 @@
 
 <br>
 
-### 5. Graphite {#2025-graphite}
-
-- **Technologies**: Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/graphite)
-- **Website**: [Visit Website](https://graphite.art)
-
-<br>
-
-### 6. Alaska {#2025-alaska}
-
-- **Technologies**: REST API
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/alaska)
-- **Website**: [Visit Website](https://www.uaa.alaska.edu/research)
-
-<br>
-
-### 7. Git {#2025-git}
-
-- **Technologies**: Ruby on Rails
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/git)
-- **Website**: [Visit Website](https://git-scm.com/)
-
-<br>
-
-### 8. Jenkins {#2025-jenkins}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/jenkins-wp)
-- **Website**: [Visit Website](https://jenkins.io)
-
-<br>
-
-### 9. Python Software Foundation {#2025-python-software-foundation}
+### 5. Python Software Foundation {#2025-python-software-foundation}
 
 - **Technologies**: HTML
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/python-software-foundation)
@@ -440,39 +408,15 @@
 
 <br>
 
-### 10. BRL-CAD {#2025-brl-cad}
+### 6. Graphite {#2025-graphite}
 
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/brl-cad)
-- **Website**: [Visit Website](https://opencax.github.io/)
-
-<br>
-
-### 11. Django Software Foundation {#2025-django-software-foundation}
-
-- **Technologies**: Django
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/django-software-foundation-8o)
-- **Website**: [Visit Website](https://www.djangoproject.com)
+- **Technologies**: Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/graphite)
+- **Website**: [Visit Website](https://graphite.art)
 
 <br>
 
-### 12. Processing Foundation {#2025-processing-foundation}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/processing-foundation)
-- **Website**: [Visit Website](http://processingfoundation.org)
-
-<br>
-
-### 13. Plone Foundation {#2025-plone-foundation}
-
-- **Technologies**: React
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/plone-foundation)
-- **Website**: [Visit Website](https://plone.org)
-
-<br>
-
-### 14. API Dash {#2025-api-dash}
+### 7. API Dash {#2025-api-dash}
 
 - **Technologies**: GraphQL, Node.js, React, TypeScript
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/api-dash)
@@ -480,7 +424,47 @@
 
 <br>
 
-### 15. Joomla! {#2025-joomla!}
+### 8. stdlib {#2025-stdlib}
+
+- **Technologies**: JavaScript, Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/stdlib)
+- **Website**: [Visit Website](https://stdlib.io)
+
+<br>
+
+### 9. Open Science Initiative for Perfusion Imaging {#2025-open-science-initiative-for-perfusion-imaging}
+
+- **Technologies**: Less
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/open-science-initiative-for-perfusion-imaging)
+- **Website**: [Visit Website](https://osipi.ismrm.org/)
+
+<br>
+
+### 10. Checker Framework {#2025-checker-framework}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/checker-framework)
+- **Website**: [Visit Website](https://checkerframework.org/)
+
+<br>
+
+### 11. Electron {#2025-electron}
+
+- **Technologies**: CSS, HTML, JavaScript, Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/electron)
+- **Website**: [Visit Website](https://electronjs.org)
+
+<br>
+
+### 12. Git {#2025-git}
+
+- **Technologies**: Ruby on Rails
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/git)
+- **Website**: [Visit Website](https://git-scm.com/)
+
+<br>
+
+### 13. Joomla! {#2025-joomla!}
 
 - **Technologies**: HTML
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/joomla)
@@ -488,19 +472,35 @@
 
 <br>
 
-### 16. freifunk {#2025-freifunk}
+### 14. National Resource for Network Biology (NRNB) {#2025-national-resource-for-network-biology-(nrnb)}
 
-- **Technologies**: Babel
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/freifunk)
-- **Website**: [Visit Website](https://freifunk.net/en)
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/national-resource-for-network-biology-nrnb)
+- **Website**: [Visit Website](https://nrnb.org)
 
 <br>
 
-### 17. Electron {#2025-electron}
+### 15. webpack {#2025-webpack}
 
-- **Technologies**: CSS, HTML, JavaScript, Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/electron)
-- **Website**: [Visit Website](https://electronjs.org)
+- **Technologies**: JavaScript, Node.js, REST API, Webpack
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/webpack)
+- **Website**: [Visit Website](https://webpack.js.org)
+
+<br>
+
+### 16. BRL-CAD {#2025-brl-cad}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/brl-cad)
+- **Website**: [Visit Website](https://opencax.github.io/)
+
+<br>
+
+### 17. Django Software Foundation {#2025-django-software-foundation}
+
+- **Technologies**: Django
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/django-software-foundation-8o)
+- **Website**: [Visit Website](https://www.djangoproject.com)
 
 <br>
 
@@ -512,89 +512,57 @@
 
 <br>
 
-### 19. stdlib {#2025-stdlib}
+### 19. Processing Foundation {#2025-processing-foundation}
 
-- **Technologies**: JavaScript, Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/stdlib)
-- **Website**: [Visit Website](https://stdlib.io)
-
-<br>
-
-### 20. Checker Framework {#2025-checker-framework}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/checker-framework)
-- **Website**: [Visit Website](https://checkerframework.org/)
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/processing-foundation)
+- **Website**: [Visit Website](http://processingfoundation.org)
 
 <br>
 
-### 21. webpack {#2025-webpack}
+### 20. Haskell.org {#2025-haskellorg}
 
-- **Technologies**: JavaScript, Node.js, REST API, Webpack
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/webpack)
-- **Website**: [Visit Website](https://webpack.js.org)
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/haskellorg)
+- **Website**: [Visit Website](https://haskell.org/)
 
 <br>
 
-### 22. Open Science Initiative for Perfusion Imaging {#2025-open-science-initiative-for-perfusion-imaging}
+### 21. Alaska {#2025-alaska}
 
-- **Technologies**: Less
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/open-science-initiative-for-perfusion-imaging)
-- **Website**: [Visit Website](https://osipi.ismrm.org/)
+- **Technologies**: REST API
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/alaska)
+- **Website**: [Visit Website](https://www.uaa.alaska.edu/research)
+
+<br>
+
+### 22. Jenkins {#2025-jenkins}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2025/organizations/jenkins-wp)
+- **Website**: [Visit Website](https://jenkins.io)
 
 <br>
 
 ## 📋 GSoC 2024 - Organization Details
 
-### 1. The ENIGMA Team {#2024-the-enigma-team}
+### 1. freifunk {#2024-freifunk}
 
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/the-enigma-team)
-- **Website**: [Visit Website](https://enigma-dev.org)
-
-<br>
-
-### 2. National Resource for Network Biology (NRNB) {#2024-national-resource-for-network-biology-(nrnb)}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/national-resource-for-network-biology-nrnb)
-- **Website**: [Visit Website](https://nrnb.org)
+- **Technologies**: Babel
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/freifunk)
+- **Website**: [Visit Website](https://freifunk.net/en)
 
 <br>
 
-### 3. Open Science Initiative for Perfusion Imaging {#2024-open-science-initiative-for-perfusion-imaging}
+### 2. Electron {#2024-electron}
 
-- **Technologies**: Less
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/open-science-initiative-for-perfusion-imaging)
-- **Website**: [Visit Website](https://osipi.ismrm.org/)
-
-<br>
-
-### 4. Python Software Foundation {#2024-python-software-foundation}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/python-software-foundation)
-- **Website**: [Visit Website](https://python-gsoc.org/)
+- **Technologies**: CSS, HTML, JavaScript, Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/electron)
+- **Website**: [Visit Website](https://electronjs.org)
 
 <br>
 
-### 5. Apertium {#2024-apertium}
-
-- **Technologies**: Less
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/apertium)
-- **Website**: [Visit Website](https://apertium.org/)
-
-<br>
-
-### 6. OpenAstronomy {#2024-openastronomy}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/openastronomy)
-- **Website**: [Visit Website](https://openastronomy.org/)
-
-<br>
-
-### 7. Haskell.org {#2024-haskellorg}
+### 3. Haskell.org {#2024-haskellorg}
 
 - **Technologies**: JavaScript
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/haskellorg)
@@ -602,35 +570,67 @@
 
 <br>
 
-### 8. Git {#2024-git}
+### 4. Django Software Foundation {#2024-django-software-foundation}
 
-- **Technologies**: Ruby on Rails
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/git)
-- **Website**: [Visit Website](https://git-scm.com/)
-
-<br>
-
-### 9. Graphite {#2024-graphite}
-
-- **Technologies**: Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/graphite)
-- **Website**: [Visit Website](https://graphite.art)
+- **Technologies**: Django
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/django-software-foundation-8o)
+- **Website**: [Visit Website](https://www.djangoproject.com)
 
 <br>
 
-### 10. caMicroscope {#2024-camicroscope}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/camicroscope)
-- **Website**: [Visit Website](https://camicroscope.github.io)
-
-<br>
-
-### 11. Polypheny {#2024-polypheny}
+### 5. Alaska {#2024-alaska}
 
 - **Technologies**: REST API
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/polypheny)
-- **Website**: [Visit Website](https://polypheny.org)
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/alaska)
+- **Website**: [Visit Website](https://www.uaa.alaska.edu/research)
+
+<br>
+
+### 6. Nightwatch.js {#2024-nightwatchjs}
+
+- **Technologies**: Angular, JavaScript, Node.js, React, Vue.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/nightwatchjs)
+- **Website**: [Visit Website](https://nightwatchjs.org)
+
+<br>
+
+### 7. The ENIGMA Team {#2024-the-enigma-team}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/the-enigma-team)
+- **Website**: [Visit Website](https://enigma-dev.org)
+
+<br>
+
+### 8. Open Science Initiative for Perfusion Imaging {#2024-open-science-initiative-for-perfusion-imaging}
+
+- **Technologies**: Less
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/open-science-initiative-for-perfusion-imaging)
+- **Website**: [Visit Website](https://osipi.ismrm.org/)
+
+<br>
+
+### 9. webpack {#2024-webpack}
+
+- **Technologies**: JavaScript, Node.js, REST API, Webpack
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/webpack)
+- **Website**: [Visit Website](https://webpack.js.org)
+
+<br>
+
+### 10. OpenAstronomy {#2024-openastronomy}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/openastronomy)
+- **Website**: [Visit Website](https://openastronomy.org/)
+
+<br>
+
+### 11. Purr Data {#2024-purr-data}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/purr-data)
+- **Website**: [Visit Website](https://www.purrdata.net/)
 
 <br>
 
@@ -642,95 +642,7 @@
 
 <br>
 
-### 13. Plone Foundation {#2024-plone-foundation}
-
-- **Technologies**: React
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/plone-foundation)
-- **Website**: [Visit Website](https://plone.org)
-
-<br>
-
-### 14. webpack {#2024-webpack}
-
-- **Technologies**: JavaScript, Node.js, REST API, Webpack
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/webpack)
-- **Website**: [Visit Website](https://webpack.js.org)
-
-<br>
-
-### 15. Electron {#2024-electron}
-
-- **Technologies**: CSS, HTML, JavaScript, Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/electron)
-- **Website**: [Visit Website](https://electronjs.org)
-
-<br>
-
-### 16. Purr Data {#2024-purr-data}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/purr-data)
-- **Website**: [Visit Website](https://www.purrdata.net/)
-
-<br>
-
-### 17. API Dash {#2024-api-dash}
-
-- **Technologies**: GraphQL, Node.js, React, TypeScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/api-dash)
-- **Website**: [Visit Website](https://apidash.dev)
-
-<br>
-
-### 18. Nightwatch.js {#2024-nightwatchjs}
-
-- **Technologies**: Angular, JavaScript, Node.js, React, Vue.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/nightwatchjs)
-- **Website**: [Visit Website](https://nightwatchjs.org)
-
-<br>
-
-### 19. rocket.chat {#2024-rocketchat}
-
-- **Technologies**: Node.js, TypeScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/rocketchat)
-- **Website**: [Visit Website](https://github.com/RocketChat)
-
-<br>
-
-### 20. stdlib {#2024-stdlib}
-
-- **Technologies**: JavaScript, Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/stdlib)
-- **Website**: [Visit Website](https://stdlib.io)
-
-<br>
-
-### 21. Jenkins {#2024-jenkins}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/jenkins-wp)
-- **Website**: [Visit Website](https://jenkins.io)
-
-<br>
-
-### 22. Django Software Foundation {#2024-django-software-foundation}
-
-- **Technologies**: Django
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/django-software-foundation-8o)
-- **Website**: [Visit Website](https://www.djangoproject.com)
-
-<br>
-
-### 23. Alaska {#2024-alaska}
-
-- **Technologies**: REST API
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/alaska)
-- **Website**: [Visit Website](https://www.uaa.alaska.edu/research)
-
-<br>
-
-### 24. BRL-CAD {#2024-brl-cad}
+### 13. BRL-CAD {#2024-brl-cad}
 
 - **Technologies**: JavaScript
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/brl-cad)
@@ -738,7 +650,31 @@
 
 <br>
 
-### 25. Open Chemistry {#2024-open-chemistry}
+### 14. Git {#2024-git}
+
+- **Technologies**: Ruby on Rails
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/git)
+- **Website**: [Visit Website](https://git-scm.com/)
+
+<br>
+
+### 15. Jenkins {#2024-jenkins}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/jenkins-wp)
+- **Website**: [Visit Website](https://jenkins.io)
+
+<br>
+
+### 16. Python Software Foundation {#2024-python-software-foundation}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/python-software-foundation)
+- **Website**: [Visit Website](https://python-gsoc.org/)
+
+<br>
+
+### 17. Open Chemistry {#2024-open-chemistry}
 
 - **Technologies**: Babel
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/open-chemistry)
@@ -746,23 +682,15 @@
 
 <br>
 
-### 26. freifunk {#2024-freifunk}
+### 18. API Dash {#2024-api-dash}
 
-- **Technologies**: Babel
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/freifunk)
-- **Website**: [Visit Website](https://freifunk.net/en)
-
-<br>
-
-### 27. JdeRobot {#2024-jderobot}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/jderobot)
-- **Website**: [Visit Website](http://jderobot.github.io)
+- **Technologies**: GraphQL, Node.js, React, TypeScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/api-dash)
+- **Website**: [Visit Website](https://apidash.dev)
 
 <br>
 
-### 28. Neutralinojs {#2024-neutralinojs}
+### 19. Neutralinojs {#2024-neutralinojs}
 
 - **Technologies**: CSS, HTML, JavaScript
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/neutralinojs)
@@ -770,13 +698,85 @@
 
 <br>
 
+### 20. National Resource for Network Biology (NRNB) {#2024-national-resource-for-network-biology-(nrnb)}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/national-resource-for-network-biology-nrnb)
+- **Website**: [Visit Website](https://nrnb.org)
+
+<br>
+
+### 21. Plone Foundation {#2024-plone-foundation}
+
+- **Technologies**: React
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/plone-foundation)
+- **Website**: [Visit Website](https://plone.org)
+
+<br>
+
+### 22. Polypheny {#2024-polypheny}
+
+- **Technologies**: REST API
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/polypheny)
+- **Website**: [Visit Website](https://polypheny.org)
+
+<br>
+
+### 23. rocket.chat {#2024-rocketchat}
+
+- **Technologies**: Node.js, TypeScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/rocketchat)
+- **Website**: [Visit Website](https://github.com/RocketChat)
+
+<br>
+
+### 24. caMicroscope {#2024-camicroscope}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/camicroscope)
+- **Website**: [Visit Website](https://camicroscope.github.io)
+
+<br>
+
+### 25. Apertium {#2024-apertium}
+
+- **Technologies**: Less
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/apertium)
+- **Website**: [Visit Website](https://apertium.org/)
+
+<br>
+
+### 26. JdeRobot {#2024-jderobot}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/jderobot)
+- **Website**: [Visit Website](http://jderobot.github.io)
+
+<br>
+
+### 27. stdlib {#2024-stdlib}
+
+- **Technologies**: JavaScript, Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/stdlib)
+- **Website**: [Visit Website](https://stdlib.io)
+
+<br>
+
+### 28. Graphite {#2024-graphite}
+
+- **Technologies**: Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2024/organizations/graphite)
+- **Website**: [Visit Website](https://graphite.art)
+
+<br>
+
 ## 📋 GSoC 2023 - Organization Details
 
-### 1. freifunk {#2023-freifunk}
+### 1. XWiki {#2023-xwiki}
 
-- **Technologies**: Babel
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/freifunk)
-- **Website**: [Visit Website](https://freifunk.net/en)
+- **Technologies**: CSS, HTML, JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/xwiki)
+- **Website**: [Visit Website](https://www.xwiki.org/)
 
 <br>
 
@@ -788,71 +788,7 @@
 
 <br>
 
-### 3. MZmine and MS-DIAL {#2023-mzmine-and-ms-dial}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/mzmine-and-ms-dial)
-- **Website**: [Visit Website](https://mzmine-ms-dial-gsoc.github.io/)
-
-<br>
-
-### 4. BRL-CAD {#2023-brl-cad}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/brl-cad)
-- **Website**: [Visit Website](https://opencax.github.io/)
-
-<br>
-
-### 5. rocket.chat {#2023-rocketchat}
-
-- **Technologies**: Node.js, TypeScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/rocketchat)
-- **Website**: [Visit Website](https://github.com/RocketChat)
-
-<br>
-
-### 6. Apertium {#2023-apertium}
-
-- **Technologies**: Less
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/apertium)
-- **Website**: [Visit Website](https://apertium.org/)
-
-<br>
-
-### 7. caMicroscope {#2023-camicroscope}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/camicroscope)
-- **Website**: [Visit Website](https://camicroscope.github.io)
-
-<br>
-
-### 8. MetaCall {#2023-metacall}
-
-- **Technologies**: Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/metacall)
-- **Website**: [Visit Website](https://metacall.io)
-
-<br>
-
-### 9. Django Software Foundation {#2023-django-software-foundation}
-
-- **Technologies**: Django
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/django-software-foundation-8o)
-- **Website**: [Visit Website](https://www.djangoproject.com)
-
-<br>
-
-### 10. Plone Foundation {#2023-plone-foundation}
-
-- **Technologies**: React
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/plone-foundation)
-- **Website**: [Visit Website](https://plone.org)
-
-<br>
-
-### 11. The ENIGMA Team {#2023-the-enigma-team}
+### 3. The ENIGMA Team {#2023-the-enigma-team}
 
 - **Technologies**: JavaScript
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/the-enigma-team)
@@ -860,7 +796,31 @@
 
 <br>
 
-### 12. Processing Foundation {#2023-processing-foundation}
+### 4. caMicroscope {#2023-camicroscope}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/camicroscope)
+- **Website**: [Visit Website](https://camicroscope.github.io)
+
+<br>
+
+### 5. BRL-CAD {#2023-brl-cad}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/brl-cad)
+- **Website**: [Visit Website](https://opencax.github.io/)
+
+<br>
+
+### 6. Plone Foundation {#2023-plone-foundation}
+
+- **Technologies**: React
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/plone-foundation)
+- **Website**: [Visit Website](https://plone.org)
+
+<br>
+
+### 7. Processing Foundation {#2023-processing-foundation}
 
 - **Technologies**: JavaScript
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/processing-foundation)
@@ -868,47 +828,15 @@
 
 <br>
 
-### 13. National Resource for Network Biology (NRNB) {#2023-national-resource-for-network-biology-(nrnb)}
+### 8. MZmine and MS-DIAL {#2023-mzmine-and-ms-dial}
 
 - **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/national-resource-for-network-biology-nrnb)
-- **Website**: [Visit Website](https://nrnb.org)
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/mzmine-and-ms-dial)
+- **Website**: [Visit Website](https://mzmine-ms-dial-gsoc.github.io/)
 
 <br>
 
-### 14. Open Chemistry {#2023-open-chemistry}
-
-- **Technologies**: Babel
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/open-chemistry)
-- **Website**: [Visit Website](https://openchemistry.org/)
-
-<br>
-
-### 15. Python Software Foundation {#2023-python-software-foundation}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/python-software-foundation)
-- **Website**: [Visit Website](https://python-gsoc.org/)
-
-<br>
-
-### 16. Purr Data {#2023-purr-data}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/purr-data)
-- **Website**: [Visit Website](https://www.purrdata.net/)
-
-<br>
-
-### 17. JdeRobot {#2023-jderobot}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/jderobot)
-- **Website**: [Visit Website](http://jderobot.github.io)
-
-<br>
-
-### 18. Jenkins {#2023-jenkins}
+### 9. Jenkins {#2023-jenkins}
 
 - **Technologies**: JavaScript
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/jenkins-wp)
@@ -916,15 +844,39 @@
 
 <br>
 
-### 19. XWiki {#2023-xwiki}
+### 10. Purr Data {#2023-purr-data}
 
-- **Technologies**: CSS, HTML, JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/xwiki)
-- **Website**: [Visit Website](https://www.xwiki.org/)
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/purr-data)
+- **Website**: [Visit Website](https://www.purrdata.net/)
 
 <br>
 
-### 20. OpenAstronomy {#2023-openastronomy}
+### 11. MetaCall {#2023-metacall}
+
+- **Technologies**: Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/metacall)
+- **Website**: [Visit Website](https://metacall.io)
+
+<br>
+
+### 12. freifunk {#2023-freifunk}
+
+- **Technologies**: Babel
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/freifunk)
+- **Website**: [Visit Website](https://freifunk.net/en)
+
+<br>
+
+### 13. rocket.chat {#2023-rocketchat}
+
+- **Technologies**: Node.js, TypeScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/rocketchat)
+- **Website**: [Visit Website](https://github.com/RocketChat)
+
+<br>
+
+### 14. OpenAstronomy {#2023-openastronomy}
 
 - **Technologies**: HTML
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/openastronomy)
@@ -932,41 +884,57 @@
 
 <br>
 
-## 📋 GSoC 2022 - Organization Details
+### 15. Open Chemistry {#2023-open-chemistry}
 
-### 1. OpenAstronomy {#2022-openastronomy}
+- **Technologies**: Babel
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/open-chemistry)
+- **Website**: [Visit Website](https://openchemistry.org/)
+
+<br>
+
+### 16. Django Software Foundation {#2023-django-software-foundation}
+
+- **Technologies**: Django
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/django-software-foundation-8o)
+- **Website**: [Visit Website](https://www.djangoproject.com)
+
+<br>
+
+### 17. National Resource for Network Biology (NRNB) {#2023-national-resource-for-network-biology-(nrnb)}
 
 - **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/openastronomy)
-- **Website**: [Visit Website](https://openastronomy.org/)
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/national-resource-for-network-biology-nrnb)
+- **Website**: [Visit Website](https://nrnb.org)
 
 <br>
 
-### 2. Processing Foundation {#2022-processing-foundation}
+### 18. Python Software Foundation {#2023-python-software-foundation}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/python-software-foundation)
+- **Website**: [Visit Website](https://python-gsoc.org/)
+
+<br>
+
+### 19. JdeRobot {#2023-jderobot}
 
 - **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/processing-foundation)
-- **Website**: [Visit Website](http://processingfoundation.org)
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/jderobot)
+- **Website**: [Visit Website](http://jderobot.github.io)
 
 <br>
 
-### 3. Jenkins {#2022-jenkins}
+### 20. Apertium {#2023-apertium}
 
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/jenkins-wp)
-- **Website**: [Visit Website](https://jenkins.io)
-
-<br>
-
-### 4. MetaCall {#2022-metacall}
-
-- **Technologies**: Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/metacall)
-- **Website**: [Visit Website](https://metacall.io)
+- **Technologies**: Less
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2023/organizations/apertium)
+- **Website**: [Visit Website](https://apertium.org/)
 
 <br>
 
-### 5. freifunk {#2022-freifunk}
+## 📋 GSoC 2022 - Organization Details
+
+### 1. freifunk {#2022-freifunk}
 
 - **Technologies**: Babel
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/freifunk)
@@ -974,135 +942,7 @@
 
 <br>
 
-### 6. Haskell.org {#2022-haskellorg}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/haskellorg)
-- **Website**: [Visit Website](https://haskell.org/)
-
-<br>
-
-### 7. Polypheny {#2022-polypheny}
-
-- **Technologies**: REST API
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/polypheny)
-- **Website**: [Visit Website](https://polypheny.org)
-
-<br>
-
-### 8. Django Software Foundation {#2022-django-software-foundation}
-
-- **Technologies**: Django
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/django-software-foundation-8o)
-- **Website**: [Visit Website](https://www.djangoproject.com)
-
-<br>
-
-### 9. SeaQL {#2022-seaql}
-
-- **Technologies**: GraphQL
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/seaql)
-- **Website**: [Visit Website](https://www.sea-ql.org)
-
-<br>
-
-### 10. Forschungszentrum Jülich {#2022-forschungszentrum-jülich}
-
-- **Technologies**: Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/forschungszentrum-julich)
-- **Website**: [Visit Website](https://fz-juelich.de/en)
-
-<br>
-
-### 11. The ENIGMA Team {#2022-the-enigma-team}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/the-enigma-team)
-- **Website**: [Visit Website](https://enigma-dev.org)
-
-<br>
-
-### 12. Git {#2022-git}
-
-- **Technologies**: Ruby on Rails
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/git)
-- **Website**: [Visit Website](https://git-scm.com/)
-
-<br>
-
-### 13. syslog-ng {#2022-syslog-ng}
-
-- **Technologies**: JavaScript, REST API
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/syslog-ng)
-- **Website**: [Visit Website](https://www.syslog-ng.com/)
-
-<br>
-
-### 14. Open Chemistry {#2022-open-chemistry}
-
-- **Technologies**: Babel
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/open-chemistry)
-- **Website**: [Visit Website](https://openchemistry.org/)
-
-<br>
-
-### 15. JBoss Community {#2022-jboss-community}
-
-- **Technologies**: Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/jboss-community)
-- **Website**: [Visit Website](http://www.jboss.org/)
-
-<br>
-
-### 16. Casbin {#2022-casbin}
-
-- **Technologies**: JavaScript, Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/casbin)
-- **Website**: [Visit Website](https://casbin.org)
-
-<br>
-
-### 17. Neutralinojs {#2022-neutralinojs}
-
-- **Technologies**: CSS, HTML, JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/neutralinojs)
-- **Website**: [Visit Website](https://neutralino.js.org)
-
-<br>
-
-### 18. Plone Foundation {#2022-plone-foundation}
-
-- **Technologies**: React
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/plone-foundation)
-- **Website**: [Visit Website](https://plone.org)
-
-<br>
-
-### 19. JdeRobot {#2022-jderobot}
-
-- **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/jderobot)
-- **Website**: [Visit Website](http://jderobot.github.io)
-
-<br>
-
-### 20. Purr Data {#2022-purr-data}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/purr-data)
-- **Website**: [Visit Website](https://www.purrdata.net/)
-
-<br>
-
-### 21. Weaviate {#2022-weaviate}
-
-- **Technologies**: GraphQL, REST API
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/weaviate)
-- **Website**: [Visit Website](https://weaviate.io)
-
-<br>
-
-### 22. rocket.chat {#2022-rocketchat}
+### 2. rocket.chat {#2022-rocketchat}
 
 - **Technologies**: Node.js, TypeScript
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/rocketchat)
@@ -1110,55 +950,15 @@
 
 <br>
 
-### 23. XWiki {#2022-xwiki}
+### 3. Git {#2022-git}
 
-- **Technologies**: CSS, HTML, JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/xwiki)
-- **Website**: [Visit Website](https://www.xwiki.org/)
-
-<br>
-
-### 24. FRRouting {#2022-frrouting}
-
-- **Technologies**: Babel
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/frrouting)
-- **Website**: [Visit Website](https://frrouting.org/)
+- **Technologies**: Ruby on Rails
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/git)
+- **Website**: [Visit Website](https://git-scm.com/)
 
 <br>
 
-### 25. Joomla! {#2022-joomla!}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/joomla)
-- **Website**: [Visit Website](https://www.joomla.org/)
-
-<br>
-
-### 26. Electron {#2022-electron}
-
-- **Technologies**: CSS, HTML, JavaScript, Node.js
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/electron)
-- **Website**: [Visit Website](https://electronjs.org)
-
-<br>
-
-### 27. Godot Engine {#2022-godot-engine}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/godot-engine)
-- **Website**: [Visit Website](https://godotengine.org)
-
-<br>
-
-### 28. Python Software Foundation {#2022-python-software-foundation}
-
-- **Technologies**: HTML
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/python-software-foundation)
-- **Website**: [Visit Website](https://python-gsoc.org/)
-
-<br>
-
-### 29. National Resource for Network Biology (NRNB) {#2022-national-resource-for-network-biology-(nrnb)}
+### 4. National Resource for Network Biology (NRNB) {#2022-national-resource-for-network-biology-(nrnb)}
 
 - **Technologies**: HTML
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/national-resource-for-network-biology-nrnb)
@@ -1166,7 +966,55 @@
 
 <br>
 
-### 30. Matrix.org {#2022-matrixorg}
+### 5. Python Software Foundation {#2022-python-software-foundation}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/python-software-foundation)
+- **Website**: [Visit Website](https://python-gsoc.org/)
+
+<br>
+
+### 6. Joomla! {#2022-joomla!}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/joomla)
+- **Website**: [Visit Website](https://www.joomla.org/)
+
+<br>
+
+### 7. BRL-CAD {#2022-brl-cad}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/brl-cad)
+- **Website**: [Visit Website](https://opencax.github.io/)
+
+<br>
+
+### 8. JBoss Community {#2022-jboss-community}
+
+- **Technologies**: Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/jboss-community)
+- **Website**: [Visit Website](http://www.jboss.org/)
+
+<br>
+
+### 9. Haskell.org {#2022-haskellorg}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/haskellorg)
+- **Website**: [Visit Website](https://haskell.org/)
+
+<br>
+
+### 10. Casbin {#2022-casbin}
+
+- **Technologies**: JavaScript, Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/casbin)
+- **Website**: [Visit Website](https://casbin.org)
+
+<br>
+
+### 11. Matrix.org {#2022-matrixorg}
 
 - **Technologies**: WebRTC
 - **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/matrixorg)
@@ -1174,11 +1022,163 @@
 
 <br>
 
-### 31. BRL-CAD {#2022-brl-cad}
+### 12. Forschungszentrum Jülich {#2022-forschungszentrum-jülich}
+
+- **Technologies**: Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/forschungszentrum-julich)
+- **Website**: [Visit Website](https://fz-juelich.de/en)
+
+<br>
+
+### 13. Neutralinojs {#2022-neutralinojs}
+
+- **Technologies**: CSS, HTML, JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/neutralinojs)
+- **Website**: [Visit Website](https://neutralino.js.org)
+
+<br>
+
+### 14. MetaCall {#2022-metacall}
+
+- **Technologies**: Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/metacall)
+- **Website**: [Visit Website](https://metacall.io)
+
+<br>
+
+### 15. Open Chemistry {#2022-open-chemistry}
+
+- **Technologies**: Babel
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/open-chemistry)
+- **Website**: [Visit Website](https://openchemistry.org/)
+
+<br>
+
+### 16. Purr Data {#2022-purr-data}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/purr-data)
+- **Website**: [Visit Website](https://www.purrdata.net/)
+
+<br>
+
+### 17. Plone Foundation {#2022-plone-foundation}
+
+- **Technologies**: React
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/plone-foundation)
+- **Website**: [Visit Website](https://plone.org)
+
+<br>
+
+### 18. Godot Engine {#2022-godot-engine}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/godot-engine)
+- **Website**: [Visit Website](https://godotengine.org)
+
+<br>
+
+### 19. Polypheny {#2022-polypheny}
+
+- **Technologies**: REST API
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/polypheny)
+- **Website**: [Visit Website](https://polypheny.org)
+
+<br>
+
+### 20. SeaQL {#2022-seaql}
+
+- **Technologies**: GraphQL
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/seaql)
+- **Website**: [Visit Website](https://www.sea-ql.org)
+
+<br>
+
+### 21. OpenAstronomy {#2022-openastronomy}
+
+- **Technologies**: HTML
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/openastronomy)
+- **Website**: [Visit Website](https://openastronomy.org/)
+
+<br>
+
+### 22. Processing Foundation {#2022-processing-foundation}
 
 - **Technologies**: JavaScript
-- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/brl-cad)
-- **Website**: [Visit Website](https://opencax.github.io/)
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/processing-foundation)
+- **Website**: [Visit Website](http://processingfoundation.org)
+
+<br>
+
+### 23. Electron {#2022-electron}
+
+- **Technologies**: CSS, HTML, JavaScript, Node.js
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/electron)
+- **Website**: [Visit Website](https://electronjs.org)
+
+<br>
+
+### 24. syslog-ng {#2022-syslog-ng}
+
+- **Technologies**: JavaScript, REST API
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/syslog-ng)
+- **Website**: [Visit Website](https://www.syslog-ng.com/)
+
+<br>
+
+### 25. Weaviate {#2022-weaviate}
+
+- **Technologies**: GraphQL, REST API
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/weaviate)
+- **Website**: [Visit Website](https://weaviate.io)
+
+<br>
+
+### 26. XWiki {#2022-xwiki}
+
+- **Technologies**: CSS, HTML, JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/xwiki)
+- **Website**: [Visit Website](https://www.xwiki.org/)
+
+<br>
+
+### 27. The ENIGMA Team {#2022-the-enigma-team}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/the-enigma-team)
+- **Website**: [Visit Website](https://enigma-dev.org)
+
+<br>
+
+### 28. JdeRobot {#2022-jderobot}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/jderobot)
+- **Website**: [Visit Website](http://jderobot.github.io)
+
+<br>
+
+### 29. Jenkins {#2022-jenkins}
+
+- **Technologies**: JavaScript
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/jenkins-wp)
+- **Website**: [Visit Website](https://jenkins.io)
+
+<br>
+
+### 30. Django Software Foundation {#2022-django-software-foundation}
+
+- **Technologies**: Django
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/django-software-foundation-8o)
+- **Website**: [Visit Website](https://www.djangoproject.com)
+
+<br>
+
+### 31. FRRouting {#2022-frrouting}
+
+- **Technologies**: Babel
+- **GSoC URL**: [View on GSoC](https://summerofcode.withgoogle.com/programs/2022/organizations/frrouting)
+- **Website**: [Visit Website](https://frrouting.org/)
 
 <br>
 
@@ -1196,7 +1196,7 @@
 
 ## 🔧 Technical Details
 
-- **Last Updated**: 2026-06-08 10:40:55
+- **Last Updated**: 2026-06-15 15:06:11
 - **Data Source**: Google Summer of Code Official API
 - **Web Technologies Detected**: angular, asp.net, babel, bootstrap, css, d3.js, django, express, fastapi, flask, graphql, html, javascript, jest, jquery, laravel, less, mocha, node.js, phoenix, react, react native, rest api, ruby on rails, sass, scss, spring boot, stylus, tailwind, three.js, typescript, vue, webpack, webrtc, websocket
 - **Update Frequency**: Weekly automatic checks
