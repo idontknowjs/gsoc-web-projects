@@ -100,7 +100,7 @@
   <br>
   More Info [here](https://issues.apache.org/jira/browse/APISIX-12)
 
-More projects under Apache Foundation, info [here](https://cwiki.apache.org/confluence/display/COMDEV/GSoC+2021+Ideas+list)
+More projects under Apache Foundation, info [here](https://cwiki.apache.org/confluence/spaces/COMDEV/pages/165223702/GSoC+2021+Ideas+list)
 
 ## 3. Wikimedia Foundation
 
@@ -123,7 +123,7 @@ More projects under Apache Foundation, info [here](https://cwiki.apache.org/conf
   <br>
   GitHub Repo(s) [here](https://github.com/RocketChat/Rocket.Chat)
   <br>
-  More info (2021) [here](https://docs.rocket.chat/contributors/gsoc/google-summer-of-code-2021#project-ideas)
+  More info (2021) [here](https://github.com/RocketChat/google-summer-of-code/blob/main/google-summer-of-code-2021.md#project-ideas)
 
 ## 5. Score Labs
 
@@ -147,7 +147,7 @@ More projects under Apache Foundation, info [here](https://cwiki.apache.org/conf
   <br>
   GitHub Repo [here](https://github.com/scorelab/Codelabz)
 
-More Score Labs projects [here](https://scorelab.org/gsoc/)
+SCoRe Lab GSoC final reports [here](https://github.com/scorelab/GSoC)
 
 ## 6. EOS Design (Python)
 
@@ -321,7 +321,7 @@ More Score Labs projects [here](https://scorelab.org/gsoc/)
 
 - Google Assistant Action (**Node.js**)
   <br>
-  More info [here](More info [here](https://docs.google.com/document/d/1posF4zhq2lAz7eikloT9_K4LnHXfJ5VWGpCtJS6rJ0M/))
+  More info [here](https://docs.google.com/document/d/1posF4zhq2lAz7eikloT9_K4LnHXfJ5VWGpCtJS6rJ0M/)
 
 ## 20. GPAC
 
@@ -365,15 +365,15 @@ More Score Labs projects [here](https://scorelab.org/gsoc/)
 
 - Sugarizer Measure activity (**JavaScript, HTML5, Vue**)
   <br>
-  More info [here](https://github.com/sugarlabs/GSoC/blob/master/Ideas-2021.md#sugarizer-measure-activity)
+  More info [here](https://github.com/sugarlabs/GSoC/blob/master/archives/Ideas-2021.md#sugarizer-measure-activity)
 
 - Sugarizer Story activity (**JavaScript, HTML5, Vue**)
   <br>
-  More info [here](hhttps://github.com/sugarlabs/GSoC/blob/master/Ideas-2021.md#sugarizer-story-activity)
+  More info [here](https://github.com/sugarlabs/GSoC/blob/master/archives/Ideas-2021.md#sugarizer-story-activity)
 
-- Sugarizer Story activity (**JavaScript, HTML5, Vue**)
+-  Sugarizer Security and Availability (**JavaScript, HTML5, Node.js**)
   <br>
-  More info [here](https://github.com/sugarlabs/GSoC/blob/master/Ideas-2021.md#sugarizer-security-and-availability)
+  More info [here](https://github.com/sugarlabs/GSoC/blob/master/archives/Ideas-2021.md#sugarizer-security-and-availability)
 
 ## 26. Performance Co-Pilot
 
@@ -439,10 +439,10 @@ More Score Labs projects [here](https://scorelab.org/gsoc/)
 
 ## 35. Open Chemistry
 
-- 3Dmol.js (**JavaScript, OpenGL/WebGL**
+- 3Dmol.js (**JavaScript, OpenGL/WebGL**)
 - JavaScript version of Open Babel (**C++, JavaScript**)
   <br>
-  More info [here](https://wiki.openchemistry.org/GSoC_Ideas_2021)
+  More info [here](https://www.openchemistry.org/gsoc/)
 
 ## 36. Open EMR
 
@@ -456,9 +456,10 @@ More Score Labs projects [here](https://scorelab.org/gsoc/)
 
 ## 38. Nteract (NumFocus)
 
-- Nteract play app (**React, JavaScript, CSS**
+- Nteract play app (**React, JavaScript, CSS**)
   <br>
-  GitHub Repo [here](https://github.com/nteract/play)
+- GitHub Organization [here](https://github.com/nteract)
+- Nteract Play [here](https://play.nteract.io/)
   <br>
   More info [here](https://github.com/nteract/nteract/wiki/GSoC-2020-Ideas#1-add-support-for-sessions-and-sharing-to-nteract-play-app)
 
@@ -467,9 +468,8 @@ More Score Labs projects [here](https://scorelab.org/gsoc/)
 ## 39. Purr Data
 
 - Skills: (**Javascript, HTML, CSS**)
-  GitLab Repo [here](https://git.purrdata.net/jwilkes/purr-data)
+  GitHub Repo [here](https://github.com/agraef/purr-data)
   <br>
-  More info [here](https://git.purrdata.net/jwilkes/summer-of-code-ideas-list#core-accessibility)
 
 ## 40. Fossasia
 
@@ -491,7 +491,7 @@ More Score Labs projects [here](https://scorelab.org/gsoc/)
 
 - OWASP Bug Logging Tool (**React**)
   <br>
-  GitHub Repo [here](https://github.com/OWASP/BLT)
+  OWASP Project [here](https://github.com/OWASP/www-project-bug-logging-tool)
 
 ## 42. SambaWiki
 
@@ -565,8 +565,6 @@ More Score Labs projects [here](https://scorelab.org/gsoc/)
 - Shaka Player HLS Enhancements
   <br>
   GitHub Repo [here](https://github.com/google/shaka-player)
-
-  All projects [here](https://storage.googleapis.com/wvtemp/shaka/Shaka%20Player%20GSoC%20Projects%20List.pdf)
 
 ## 50. JBoss Community
 
